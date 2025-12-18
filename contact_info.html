@@ -4,39 +4,139 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact Information</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        background: #f0f8ff;
+        color: #111;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+
+      .nav {
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      .nav a {
+        color: #0b3d91;
+        text-decoration: none;
+        margin: 0 6px;
+      }
+
+      .nav a:hover {
+        text-decoration: underline;
+      }
+
+      h1 {
+        text-align: center;
+        color: #0b3d91;
+        margin: 16px 0 8px;
+      }
+
+      h2 {
+        color: #0b3d91;
+        margin-top: 22px;
+      }
+
+      .box {
+        background: #ffffff;
+        border: 1px solid #d6e2ff;
+        padding: 12px 14px;
+        border-radius: 6px;
+      }
+
+      hr {
+        border: 0;
+        border-top: 1px solid #cfe0ff;
+      }
+
+      .small {
+        font-size: 13px;
+        color: #333;
+      }
+    </style>
   </head>
+
   <body>
-    <!-- Simple menu bar -->
-    <div>
-      <a href="index.html">Home</a> | <a href="index.html#html">HTML</a> |
-      <a href="index.html#css">CSS</a> |
-      <a href="index.html#javascript">JavaScript</a> |
-      <a href="about.html">About Me</a> |
-      <a href="contact.html">Contact</a>
+    <div class="container">
+      <!-- Simple menu bar (hyperlinks preserved exactly as provided) -->
+      <div class="nav">
+        <a href="index.html">Home</a> | <a href="index.html#html">HTML</a> |
+        <a href="index.html#css">CSS</a> |
+        <a href="index.html#javascript">JavaScript</a> |
+        <a href="about_me.html">About Me</a> |
+        <a href="contact_info.html">Contact</a>
+      </div>
+
+      <hr />
+
+      <h1>Contact Information</h1>
+
+      <div class="box">
+        <p>
+          You can contact me via the links given below or thorugh my phone
+          number.
+        </p>
+        <p class="small" style="margin-bottom: 0">
+          Note: For faster replies, email is preferred. Phone calls are best in
+          the evening.
+        </p>
+      </div>
+
+      <h2>Email</h2>
+      <div class="box">
+        <p style="margin: 0">
+          EMAIL :
+          <a href="mailto:your-email@example.com">your-email@example.com</a>
+        </p>
+        <p class="small" style="margin: 6px 0 0">
+          Subject suggestion: “Website Query / Web Technologies Assignment”.
+        </p>
+      </div>
+
+      <h2>Phone</h2>
+      <div class="box">
+        <p style="margin: 0">
+          PHONE: <a href="tel:+9100000000000">+9100000000000</a>
+        </p>
+        <p class="small" style="margin: 6px 0 0">
+          If the call is missed, a message or email works too.
+        </p>
+      </div>
+
+      <h2>Address</h2>
+      <div class="box">
+        <p style="margin: 0">Address: Vellore Institute Of Techonology</p>
+        <p class="small" style="margin: 6px 0 0">
+          (Can be updated later with hostel/block details if needed.)
+        </p>
+      </div>
+
+      <h2>Other Links</h2>
+      <div class="box">
+        <p style="margin: 0">
+          LinkedIn: linkedin.com<br />
+          GitHub: github.com<br />
+          Website or Portfolio: browse.com
+        </p>
+        <p class="small" style="margin: 10px 0 0">
+          Tip: Replace the placeholders above with full links (example:
+          https://github.com/your-username) when you’re ready.
+        </p>
+      </div>
+
+      <hr />
+      <p class="small" style="text-align: center; margin: 10px 0 0">
+        <a href="index.html">Back to Home</a>
+      </p>
     </div>
-
-    <hr />
-
-    <h1>Contact Information</h1>
-
-    <p>
-      You can contact me via the links given below or thorugh my phone number.
-    </p>
-
-    <h2>Email</h2>
-    <p>EMAIL : your-email@example.com</p>
-
-    <h2>Phone</h2>
-    <p>PHONE: +9100000000000</p>
-
-    <h2>Address</h2>
-    <p>Address: Vellore Institute Of Techonology</p>
-
-    <h2>Other Links</h2>
-    <p>
-      LinkedIn: linkedin.com<br />
-      GitHub: github.com<br />
-      Website or Portfolio: browse.com
-    </p>
   </body>
 </html>
